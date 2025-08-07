@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduSphere 360 - Next-Gen School Management</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #4f46e5 0%, #10b981 100%);
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .dashboard-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+        .animated-underline {
+            position: relative;
+            display: inline-block;
+        }
+        .animated-underline::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: #4f46e5;
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+        .animated-underline:hover::after {
+            transform: scaleX(1);
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <i class="fas fa-graduation-cap text-indigo-600 text-2xl mr-2"></i>
+                        <span class="text-xl font-bold text-gray-900">EduSphere 360</span>
+                    </div>
+                </div>
+                <div class="hidden md:ml-6 md:flex md:items-center md:space-x-8">
+                    <a href="#features" class="animated-underline px-3 py-2 text-sm font-medium">Features</a>
+                    <a href="#solutions" class="animated-underline px-3 py-2 text-sm font-medium">Solutions</a>
+                    <a href="#pricing" class="animated-underline px-3 py-2 text-sm font-medium">Pricing</a>
+                    <a href="#about" class="animated-underline px-3 py-2 text-sm font-medium">About</a>
+                    <a href="#contact" class="px-3 py-2 text-sm font-medium bg-indigo-600 text-white rounded-md hover:bg-indigo-700 transition">Request Demo</a>
+                </div>
+                <div class="-mr-2 flex items-center md:hidden">
+                    <button type="button" class="inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="gradient-bg text-white">
+        <div class="max-w-7xl mx-auto py-16 px-4 sm:py-24 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h1 class="text-4xl font-extrabold tracking-tight sm:text-5xl lg:text-6xl">
+                    The Future of School Management
+                </h1>
+                <p class="mt-6 max-w-2xl mx-auto text-xl">
+                    An all-in-one cloud platform revolutionizing education administration with AI-powered tools, seamless communication, and data-driven insights.
+                </p>
+                <div class="mt-10 flex justify-center space-x-4">
+                    <a href="#contact" class="px-8 py-3 border border-transparent text-base font-medium rounded-md text-indigo-700 bg-white hover:bg-gray-50 md:py-4 md:text-lg md:px-10 transition">
+                        Get Started
+                    </a>
+                    <a href="#features" class="px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-indigo-800 bg-opacity-60 hover:bg-opacity-70 md:py-4 md:text-lg md:px-10 transition">
+                        Learn More
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <div id="features" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                    Comprehensive School Management Features
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 mx-auto">
+                    Everything your institution needs in one unified platform
+                </p>
+            </div>
+
+            <div class="mt-16 dashboard-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card bg-white rounded-lg shadow-md p-6 transition duration-300">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0 bg-indigo-100 rounded-md p-3">
+                            <i class="fas fa-chart-line text-indigo-600 text-xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium text-gray-900">AI-Driven Analytics</h3>
+                        </div>
+                    </div>
+                    <p class="mt-4 text-gray-500">
+                        Predictive analytics for student performance, automated intervention recommendations, and institutional health monitoring.
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card bg-white rounded-lg shadow-md p-6 transition duration-300">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0 bg-green-100 rounded-md p-3">
+                            <i class="fas fa-robot text-green-600 text-xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium text-gray-900">Smart Automation</h3>
+                        </div>
+                    </div>
+                    <p class="mt-4 text-gray-500">
+                        AI-generated timetables, automated grading workflows, and intelligent resource allocation.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card bg-white rounded-lg shadow-md p-6 transition duration-300">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0 bg-blue-100 rounded-md p-3">
+                            <i class="fas fa-users text-blue-600 text-xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium text-gray-900">Hybrid Learning</h3>
+                        </div>
+                    </div>
+                    <p class="mt-4 text-gray-500">
+                        Unified platform for in-person and remote learning with integrated Zoom and Google Classroom.
+                    </p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-card bg-white rounded-lg shadow-md p-6 transition duration-300">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0 bg-purple-100 rounded-md p-3">
+                            <i class="fas fa-fingerprint text-purple-600 text-xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium text-gray-900">Biometric System</h3>
+                        </div>
+                    </div>
+                    <p class="mt-4 text-gray-500">
+                        Facial recognition and QR code attendance with real-time notifications to parents.
+                    </p>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="feature-card bg-white rounded-lg shadow-md p-6 transition duration-300">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0 bg-yellow-100 rounded-md p-3">
+                            <i class="fas fa-gamepad text-yellow-600 text-xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium text-gray-900">Gamification</h3>
+                        </div>
+                    </div>
+                    <p class="mt-4 text-gray-500">
+                        Student motivation dashboards with achievement badges and leaderboards.
+                    </p>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="feature-card bg-white rounded-lg shadow-md p-6 transition duration-300">
+                    <div class="flex items-center">
+                        <div class="flex-shrink-0 bg-red-100 rounded-md p-3">
+                            <i class="fas fa-shield-alt text-red-600 text-xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <h3 class="text-lg font-medium text-gray-900">Blockchain Security</h3>
+                        </div>
+                    </div>
+                    <p class="mt-4 text-gray-500">
+                        Tamper-proof academic records and verifiable digital certificates.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Solutions Section -->
+    <div id="solutions" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:text-center">
+                <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                    Solutions for Every Stakeholder
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 lg:mx-auto">
+                    Role-based access tailored to each user's needs
+                </p>
+            </div>
+
+            <div class="mt-20">
+                <div class="space-y-16 lg:space-y-0 lg:grid lg:grid-cols-3 lg:gap-x-8 lg:gap-y-16">
+                    <!-- Admin Solution -->
+                    <div class="relative group">
+                        <div class="absolute -inset-1 bg-gradient-to-r from-purple-600 to-indigo-600 rounded-lg blur opacity-25 group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
+                        <div class="relative bg-white p-6 rounded-lg shadow-lg h-full">
+                            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-indigo-500 text-white">
+                                <i class="fas fa-user-shield text-xl"></i>
+                            </div>
+                            <h3 class="mt-4 text-lg font-medium text-gray-900">Administrators</h3>
+                            <ul class="mt-4 space-y-2 text-gray-500">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                    <span>Complete institutional oversight</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                    <span>Financial management and reporting</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                    <span>Regulatory compliance tools</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                    <span>Advanced analytics dashboard</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Teacher Solution -->
+                    <div class="relative group">
+                        <div class="absolute -inset-1 bg-gradient-to-r from-blue-600 to-teal-600 rounded-lg blur opacity-25 group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
+                        <div class="relative bg-white p-6 rounded-lg shadow-lg h-full">
+                            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-blue-500 text-white">
+                                <i class="fas fa-chalkboard-teacher text-xl"></i>
+                            </div>
+                            <h3 class="mt-4 text-lg font-medium text-gray-900">Teachers</h3>
+                            <ul class="mt-4 space-y-2 text-gray-500">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                    <span>Automated grading and assessment</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                    <span>Lesson planning tools</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                    <span>Behavior tracking and reporting</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                    <span>Parent communication portal</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Parent Solution -->
+                    <div class="relative group">
+                        <div class="absolute -inset-1 bg-gradient-to-r from-pink-600 to-red-600 rounded-lg blur opacity-25 group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
+                        <div class="relative bg-white p-6 rounded-lg shadow-lg h-full">
+                            <div class="flex items-center justify-center h-12 w-12 rounded-md bg-pink-500 text-white">
+                                <i class="fas fa-user-friends text-xl"></i>
+                            </div>
+                            <h3 class="mt-4 text-lg font-medium text-gray-900">Parents</h3>
+                            <ul class="mt-4 space-y-2 text-gray-500">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                    <span>Real-time academic updates</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                    <span>Attendance notifications</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                    <span>Secure messaging with teachers</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                    <span>Fee payment and school shop</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pricing Section -->
+    <div id="pricing" class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center">
+                <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                    Flexible Pricing Plans
+                </h2>
+                <p class="mt-4 max-w-2xl text-xl text-gray-500 mx-auto">
+                    Scalable solutions for institutions of all sizes
+                </p>
+            </div>
+
+            <div class="mt-16 space-y-8 lg:space-y-0 lg:grid lg:grid-cols-3 lg:gap-x-8">
+                <!-- Basic Plan -->
+                <div class="bg-white border border-gray-200 rounded-lg shadow-sm divide-y divide-gray-200">
+                    <div class="p-6">
+                        <h3 class="text-lg font-medium text-gray-900">Basic</h3>
+                        <p class="mt-4 text-sm text-gray-500">
+                            For small schools and startups
+                        </p>
+                        <p class="mt-8">
+                            <span class="text-4xl font-extrabold text-gray-900">$29</span>
+                            <span class="text-base font-medium text-gray-500">/month</span>
+                        </p>
+                        <p class="mt-2 text-sm text-gray-500">
+                            Per staff member (billed annually)
+                        </p>
+                        <a href="#" class="mt-8 block w-full py-3 px-6 border border-transparent rounded-md text-center font-medium text-white bg-indigo-600 hover:bg-indigo-700 transition">
+                            Get started
+                        </a>
+                    </div>
+                    <div class="pt-6 pb-8 px-6">
+                        <h4 class="text-xs font-medium text-gray-900 tracking-wide uppercase">What's included</h4>
+                        <ul class="mt-6 space-y-4">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Core school management</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Basic analytics</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Parent communication</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Up to 500 students</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Pro Plan -->
+                <div class="bg-white border-2 border-indigo-600 rounded-lg shadow-sm divide-y divide-gray-200 transform scale-105">
+                    <div class="p-6">
+                        <div class="flex justify-between">
+                            <h3 class="text-lg font-medium text-gray-900">Professional</h3>
+                            <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-indigo-100 text-indigo-800">
+                                Most popular
+                            </span>
+                        </div>
+                        <p class="mt-4 text-sm text-gray-500">
+                            For growing institutions
+                        </p>
+                        <p class="mt-8">
+                            <span class="text-4xl font-extrabold text-gray-900">$59</span>
+                            <span class="text-base font-medium text-gray-500">/month</span>
+                        </p>
+                        <p class="mt-2 text-sm text-gray-500">
+                            Per staff member (billed annually)
+                        </p>
+                        <a href="#" class="mt-8 block w-full py-3 px-6 border border-transparent rounded-md text-center font-medium text-white bg-indigo-600 hover:bg-indigo-700 transition">
+                            Get started
+                        </a>
+                    </div>
+                    <div class="pt-6 pb-8 px-6">
+                        <h4 class="text-xs font-medium text-gray-900 tracking-wide uppercase">What's included</h4>
+                        <ul class="mt-6 space-y-4">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>All Basic features</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Advanced analytics</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>AI scheduling</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Biometric attendance</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Up to 2,000 students</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Enterprise Plan -->
+                <div class="bg-white border border-gray-200 rounded-lg shadow-sm divide-y divide-gray-200">
+                    <div class="p-6">
+                        <h3 class="text-lg font-medium text-gray-900">Enterprise</h3>
+                        <p class="mt-4 text-sm text-gray-500">
+                            For districts and large institutions
+                        </p>
+                        <p class="mt-8">
+                            <span class="text-4xl font-extrabold text-gray-900">Custom</span>
+                        </p>
+                        <p class="mt-2 text-sm text-gray-500">
+                            Volume pricing available
+                        </p>
+                        <a href="#" class="mt-8 block w-full py-3 px-6 border border-transparent rounded-md text-center font-medium text-indigo-600 bg-white hover:bg-gray-50 border-gray-300 transition">
+                            Contact sales
+                        </a>
+                    </div>
+                    <div class="pt-6 pb-8 px-6">
+                        <h4 class="text-xs font-medium text-gray-900 tracking-wide uppercase">What's included</h4>
+                        <ul class="mt-6 space-y-4">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>All Professional features</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Blockchain certification</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Dedicated support</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>API access</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-green-500 mt-1 mr-2"></i>
+                                <span>Unlimited students</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <div id="about" class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:grid lg:grid-cols-12 lg:gap-8">
+                <div class="lg:col-span-6">
+                    <h2 class="text-3xl font-extrabold text-gray-900 sm:text-4xl">
+                        Why EduSphere 360 Stands Out
+                    </h2>
+                    <p class="mt-3 text-lg text-gray-500">
+                        In a crowded edtech market, our platform delivers unique value through:
+                    </p>
+                    <div class="mt-12 space-y-10">
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <div class="flex items-center justify-center h-12 w-12 rounded-md bg-indigo-500 text-white">
+                                    <i class="fas fa-brain text-xl"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-medium text-gray-900">AI-Powered Intelligence</h4>
+                                <p class="mt-2 text-gray-500">
+                                    Our proprietary algorithms analyze millions of data points to provide actionable insights that improve learning outcomes.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <div class="flex items-center justify-center h-12 w-12 rounded-md bg-indigo-500 text-white">
+                                    <i class="fas fa-shield-alt text-xl"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-medium text-gray-900">Unmatched Security</h4>
+                                <p class="mt-2 text-gray-500">
+                                    Military-grade encryption combined with blockchain technology ensures student data remains private and tamper-proof.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="flex-shrink-0">
+                                <div class="flex items-center justify-center h-12 w-12 rounded-md bg-indigo-500 text-white">
+                                    <i class="fas fa-random text-xl"></i>
+                                </div>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="text-lg font-medium text-gray-900">Seamless Integration</h4>
+                                <p class="mt-2 text-gray-500">
+                                    Works with your existing tools through our open API and pre-built connectors for all major education platforms.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-12 lg:mt-0 lg:col-span-6">
+                    <div class="bg-gray-50 rounded-lg shadow-lg p-6">
+                        <h3 class="text-xl font-medium text-gray-900">Business Model & Projections</h3>
+                        <div class="mt-6 space-y-6">
+                            <div>
+                                <h4 class="text-md font-medium text-gray-900">Monetization Strategy</h4>
+                                <ul class="mt-2 space-y-2 text-gray-500">
+                                    <li class="flex items-start">
+                                        <i class="fas fa-circle text-xs text-indigo-500 mt-2 mr-2"></i>
+                                        <span>SaaS subscription tiers with volume discounts</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-circle text-xs text-indigo-500 mt-2 mr-2"></i>
+                                        <span>Premium AI tutoring and analytics add-ons</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-circle text-xs text-indigo-500 mt-2 mr-2"></i>
+                                        <span>Marketplace commissions on school supplies</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-circle text-xs text-indigo-500 mt-2 mr-2"></i>
+                                        <span>Certification and transcript verification fees</span>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 class="text-md font-medium text-gray-900">Market Potential</h4>
+                                <p class="mt-2 text-gray-500">
+                                    Targeting 5% of the $26B global school management software market within 5 years, with projected ARR of $130M.
+                                </p>
+                            </div>
+                            <div>
+                                <h4 class="text-md font-medium text-gray-900">Technical Requirements</h4>
+                                <ul class="mt-2 space-y-2 text-gray-500">
+                                    <li class="flex items-start">
+                                        <i class="fas fa-server text-indigo-500 mt-1 mr-2"></i>
+                                        <span>AWS cloud infrastructure with multi-region deployment</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-mobile-alt text-indigo-500 mt-1 mr-2"></i>
+                                        <span>React Native for cross-platform mobile apps</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fas fa-robot text-indigo-500 mt-1 mr-2"></i>
+                                        <span>TensorFlow/PyTorch for AI components</span>
+                                    </li>
+                                    <li class="flex items-start">
+                                        <i class="fab fa-ethereum text-indigo-500 mt-1 mr-2"></i>
+                                        <span>Ethereum blockchain for certification</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <div id="contact" class="gradient-bg text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:grid lg:grid-cols-2 lg:gap-8">
+                <div>
+                    <h2 class="text-3xl font-extrabold sm:text-4xl">
+                        Ready to transform your institution?
+                    </h2>
+                    <p class="mt-3 text-lg">
+                        Schedule a personalized demo to see EduSphere 360 in action.
+                    </p>
+                    <div class="mt-8">
+                        <div class="flex items-center">
+                            <i class="fas fa-phone-alt mr-4 text-xl"></i>
+                            <span class="text-lg">+254 (700) 000-000</span>
+                        </div>
+                        <div class="mt-4 flex items-center">
+                            <i class="fas fa-envelope mr-4 text-xl"></i>
+                            <span class="text-lg">luxelegioninc@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-12 lg:mt-0">
+                    <form class="space-y-6">
+                        <div>
+                            <label for="name" class="sr-only">Full name</label>
+                            <input type="text" id="name" placeholder="Full name" class="block w-full px-4 py-3 rounded-md border border-transparent bg-white bg-opacity-20 placeholder-white focus:outline-none focus:ring-2 focus:ring-white focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="email" class="sr-only">Email</label>
+                            <input type="email" id="email" placeholder="Email address" class="block w-full px-4 py-3 rounded-md border border-transparent bg-white bg-opacity-20 placeholder-white focus:outline-none focus:ring-2 focus:ring-white focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="school" class="sr-only">School/Organization</label>
+                            <input type="text" id="school" placeholder="School/Organization" class="block w-full px-4 py-3 rounded-md border border-transparent bg-white bg-opacity-20 placeholder-white focus:outline-none focus:ring-2 focus:ring-white focus:border-transparent">
+                        </div>
+                        <div>
+                            <button type="submit" class="w-full flex justify-center py-3 px-6 border border-transparent rounded-md shadow-sm text-lg font-medium text-indigo-700 bg-white hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-white transition">
+                                Request Demo
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white">
+        <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-sm font-semibold uppercase tracking-wider">Product</h3>
+                    <ul class="mt-4 space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Features</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Pricing</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Integrations</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Roadmap</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold uppercase tracking-wider">Resources</h3>
+                    <ul class="mt-4 space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Documentation</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Guides</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Webinars</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">API Reference</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold uppercase tracking-wider">Company</h3>
+                    <ul class="mt-4 space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">About</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Careers</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Press</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Partners</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold uppercase tracking-wider">Legal</h3>
+                    <ul class="mt-4 space-y-2">
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Privacy</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">Terms</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">GDPR</a></li>
+                        <li><a href="#" class="text-gray-300 hover:text-white transition">FERPA</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-12 border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center">
+                    <i class="fas fa-graduation-cap text-indigo-400 text-2xl mr-2"></i>
+                    <span class="text-xl font-bold">EduSphere 360</span>
+                </div>
+                <div class="mt-4 md:mt-0 flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i class="fab fa-facebook-f text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i class="fab fa-twitter text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i class="fab fa-linkedin-in text-xl"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white transition">
+                        <i class="fab fa-youtube text-xl"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple JavaScript for mobile menu toggle (could be expanded)
+        document.querySelector('nav button').addEventListener('click', function() {
+            const mobileMenu = document.querySelector('.md\\:hidden + .hidden');
+            if (mobileMenu) {
+                mobileMenu.classList.toggle('hidden');
+            }
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Handle footer links
+        document.querySelectorAll('footer a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href === '#') {
+                    e.preventDefault();
+                    // Add your custom behavior here for empty links
+                    console.log('Footer link clicked:', this.textContent);
+                    // Example: Show a modal or alert
+                    alert('This feature is coming soon!');
+                }
+                // Other links will work normally
+            });
+        });
+    </script>
+</body>
+</html>
